@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign In — Haile-Manas Academy Library</title>
+<meta name="description" content="Sign in to the Haile-Manas Academy Library and Media Center with your official Academy email account.">
+<link rel="icon" href="images/favicon.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+<!-- Google Identity Services: loaded now so the button works the moment
+     CONFIG.googleClientId is set in script.js. Harmless if left unused. -->
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+<div class="auth-shell">
+
+  <div class="auth-photo">
+    <img src="images/students-tablets.jpg" alt="Haile-Manas Academy students studying with tablets in class">
+    <div class="auth-photo-copy">
+      <span class="eyebrow">Haile-Manas Academy</span>
+      <h2>One account for the whole library.</h2>
+      <p>Students, teachers, librarians, and administrators all sign in here with their official Academy email address.</p>
+    </div>
+  </div>
+
+  <div class="auth-form-side">
+    <div class="auth-card">
+      <div class="brand"><img src="images/logo.png" alt="Haile-Manas Academy" class="brand-logo" style="height:44px"></div>
+      <p class="auth-sub">Library &amp; Media Center — sign in with your Academy account</p>
+
+      <div id="login-msg" class="form-msg"></div>
+
+      <form id="login-form">
+        <div class="field">
+          <label for="email">Academy email</label>
+          <input type="email" id="email" name="email" required placeholder="firstname2028@hmacademy.org" autocomplete="username">
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" required placeholder="••••••••" autocomplete="current-password">
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%">Sign in</button>
+      </form>
+
+      <div class="divider">or continue with</div>
+      <div class="sso-row">
+        <div id="google-signin-btn"></div>
+        <button type="button" id="microsoft-signin-btn" class="btn-sso">Sign in with Microsoft 365</button>
+      </div>
+
+      <div class="demo-accounts">
+        <strong>Demo accounts</strong> (password: <code>Password123!</code>)<br>
+        <code>student@hmacademy.org</code> · <code>teacher@hmacademy.org</code><br>
+        <code>librarian@hmacademy.org</code> · <code>admin@hmacademy.org</code>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

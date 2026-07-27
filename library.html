@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Browse the Catalog — Haile-Manas Academy Library</title>
+<link rel="icon" href="images/favicon.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="brand">
+      <img src="images/logo.png" alt="Haile-Manas Academy" class="brand-logo">
+      <small>Library &amp; Media Center</small>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="library.html">Browse Library</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+    </ul>
+    <div class="nav-user" data-nav-user></div>
+  </nav>
+</header>
+
+<section class="section-tight">
+  <div class="container">
+    <div class="section-head" style="margin-bottom:22px">
+      <div>
+        <h2>Browse the catalog</h2>
+        <p>Search across every title in the collection, or filter by subject and availability.</p>
+      </div>
+      <span class="text-muted" id="result-count"></span>
+    </div>
+
+    <div class="filters-bar">
+      <div class="search-wrap">
+        <input type="search" id="search-input" placeholder="Search by title, author, or ISBN…" aria-label="Search">
+      </div>
+      <select id="category-select" aria-label="Filter by category"></select>
+      <select id="availability-select" aria-label="Filter by availability">
+        <option value="">All copies</option>
+        <option value="available">Available now</option>
+        <option value="unavailable">Currently on loan</option>
+      </select>
+      <select id="sort-select" aria-label="Sort by">
+        <option value="title">Sort: Title A–Z</option>
+        <option value="author">Sort: Author A–Z</option>
+        <option value="year">Sort: Newest first</option>
+        <option value="rating">Sort: Highest rated</option>
+      </select>
+    </div>
+
+    <div class="book-grid" id="book-grid"></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Haile-Manas Academy. All rights reserved.</span>
+      <span>Ethiopia Education Initiatives</span>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<script src="script.js"></script>
+</body>
+</html>

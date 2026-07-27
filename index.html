@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Haile-Manas Academy Library — Digital Library</title>
+<meta name="description" content="The Haile-Manas Academy Library's digital catalog — search, borrow, and reserve books online.">
+<link rel="icon" href="images/favicon.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="brand">
+      <img src="images/logo.png" alt="Haile-Manas Academy" class="brand-logo">
+      <small>Library &amp; Media Center</small>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="library.html">Browse Library</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+    </ul>
+    <div class="nav-user" data-nav-user></div>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-inner hero-inner-single">
+    <div>
+      <span class="eyebrow">Haile-Manas Academy Library</span>
+      <h1>Every book the Academy owns, <em>one search away</em>.</h1>
+      <p class="lead">Search the full catalog, borrow and reserve titles online, and keep track of your reading history — built for students, teachers, and librarians alike.</p>
+      <form id="hero-search-form" class="hero-search" role="search">
+        <input type="search" name="q" placeholder="Search by title, author, or ISBN…" aria-label="Search the catalog">
+        <button class="btn btn-gold" type="submit">Search</button>
+      </form>
+      <div class="hero-cta">
+        <a href="library.html" class="btn btn-primary">Browse the catalog</a>
+        <a href="login.html" class="btn btn-outline" style="border-color:rgba(255,255,255,0.4);color:#fff">Sign in</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong id="stat-total-books">—</strong><span>Titles in catalog</span></div>
+        <div><strong id="stat-categories">—</strong><span>Subject areas</span></div>
+        <div><strong>24/7</strong><span>Online access</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="campus-strip">
+      <figure>
+        <img src="images/campus-aerial.jpg" alt="Aerial view of the Haile-Manas Academy campus">
+        <figcaption>The Haile-Manas Academy campus</figcaption>
+      </figure>
+      <figure>
+        <img src="images/students-tablets.jpg" alt="Haile-Manas Academy students using tablets in class">
+        <figcaption>Students accessing course material and the digital library</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2>Featured this month</h2>
+        <p>Highly rated titles from across the collection, selected by our librarians.</p>
+      </div>
+      <a href="library.html" class="btn btn-outline">View full catalog →</a>
+    </div>
+    <div class="book-grid" id="featured-books"></div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2>Built for every role at the Academy</h2>
+        <p>One system for students, teachers, librarians, and administrators — each with the tools they actually need.</p>
+      </div>
+    </div>
+    <div class="role-grid">
+      <div class="role-card">
+        <div class="icon">🎓</div>
+        <h3>Students</h3>
+        <p>Search the catalog, borrow and reserve books, save favorites, and track your reading history.</p>
+      </div>
+      <div class="role-card">
+        <div class="icon">🧑‍🏫</div>
+        <h3>Teachers</h3>
+        <p>Everything students have, plus extended borrowing limits set by the administrator.</p>
+      </div>
+      <div class="role-card">
+        <div class="icon">📚</div>
+        <h3>Librarians</h3>
+        <p>Issue and return books, approve reservations, and maintain the collection in real time.</p>
+      </div>
+      <div class="role-card">
+        <div class="icon">🛠️</div>
+        <h3>Administrators</h3>
+        <p>Manage users and roles, oversee borrowing records, and configure library-wide settings.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-badge">
+          <img src="images/logo.png" alt="Haile-Manas Academy" class="brand-logo">
+        </div>
+        <p style="max-width:38ch;color:rgba(255,255,255,0.6);font-size:0.9rem;margin-top:14px">The official library and media center catalog of Haile-Manas Academy, an initiative of Ethiopia Education Initiatives.</p>
+      </div>
+      <div>
+        <h4>Library</h4>
+        <a href="library.html">Browse catalog</a>
+        <a href="login.html">Sign in</a>
+        <a href="dashboard.html">My dashboard</a>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <a href="mailto:library@hmacademy.org">Contact the library</a>
+        <a href="login.html">Report a lost or damaged book</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Haile-Manas Academy. All rights reserved.</span>
+      <span>Ethiopia Education Initiatives</span>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<script src="script.js"></script>
+</body>
+</html>

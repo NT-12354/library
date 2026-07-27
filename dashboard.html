@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard — Haile-Manas Academy Library</title>
+<link rel="icon" href="images/favicon.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="brand">
+      <img src="images/logo.png" alt="Haile-Manas Academy" class="brand-logo">
+      <small>Library &amp; Media Center</small>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="library.html">Browse Library</a></li>
+      <li><a href="dashboard.html" class="active">Dashboard</a></li>
+    </ul>
+    <div class="nav-user" data-nav-user></div>
+  </nav>
+</header>
+
+<div id="dash-shell" class="dash-shell">
+  <aside class="dash-side">
+    <div class="flex-between" style="margin-bottom:6px">
+      <div>
+        <div style="font-weight:700" id="dash-user-name">—</div>
+        <span class="badge-role" id="dash-user-role">—</span>
+      </div>
+    </div>
+    <h4>Menu</h4>
+    <nav id="dash-side-nav"></nav>
+  </aside>
+  <main class="dash-main" id="dash-main">
+    <!-- Rendered by script.js based on the signed-in user's role -->
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
